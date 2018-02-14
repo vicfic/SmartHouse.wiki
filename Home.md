@@ -1,6 +1,7 @@
 Welcome to the SmartHouse wiki!
 
 **Canal de comunicaciones**: Telegram
+
 **Nombre del equipo**: SmartHouse
 
 **Miembros:**
