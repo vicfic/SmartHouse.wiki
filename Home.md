@@ -8,3 +8,5 @@ Welcome to the SmartHouse wiki!
 * Elías Ferreiro Borreiros: UX
 * José Manuel González Núñez: Responsable de sensórica y geolocalización
 * David Rivas González: Responsable de tecnologías específicas
+
+**Breve descripción del proyecto y funcionalidades:**
