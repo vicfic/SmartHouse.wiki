@@ -11,6 +11,7 @@ Welcome to the SmartHouse wiki!
 
 **Breve descripción del proyecto y funcionalidades:**
 
+
 * Un servidor domótico centralizado
 * Interacción con sensores, actuadores y beacons
 * Aprovechar la geolocalización del dispositivo móvil para la implementación de alguna funcionalidad
