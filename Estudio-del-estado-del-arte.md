@@ -1,0 +1,1 @@
+En esta página se expone el estudio del estado del arte sobre el tema en cuestión.
