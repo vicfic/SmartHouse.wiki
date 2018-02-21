@@ -1,0 +1,1 @@
+Este es el diagrama de alto nivel que representa la arquitectura del sistema 
