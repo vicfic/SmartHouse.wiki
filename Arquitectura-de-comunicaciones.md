@@ -2,8 +2,8 @@ En esta página se ilustra la arquitectura de alto nivel del sistema y se enumer
 
 Elementos hardware fundamentales:
 
-* **Beacon bluetooth:** para la localización en interiores
-* **Relé:** permitir paso de corriente 
-* **Esp8266 12e nodemcu:** dar instrucciones del servidor al relé
-* **Raspberry:** para el servidor
-* **Sensor de humedad:** medir temperatura y humedad de la casa
+* **Beacon bluetooth:** Localización en interiores
+* **Relé:** Permitir el paso de corriente 
+* **Esp8266 12e nodemcu:** Dar instrucciones del servidor al relé
+* **Raspberry:** Alojar al servidor
+* **Sensor de humedad:** Medir temperatura y humedad de la casa
