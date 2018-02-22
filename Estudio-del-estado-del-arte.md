@@ -201,4 +201,4 @@ Algunas de sus principales características son:
 
 ![](https://lh3.googleusercontent.com/pC8QaK1UGn4PZ5pMIcDsp_KCdjqjELwT1GfWNwkRnuEAhpeYoGxfLFeQReGhp4yj_uA=h900-rw)
 
-![](https://lh3.googleusercontent.com/BD1hBrXJuEQRuvMSXSvdlBc2luOH_3CtwyIDJAD7kw8qAjtvdoZ6PisZFsLXFZjKKpY=h310-rw)
+![](https://lh3.googleusercontent.com/60Cw6OZ9unILZzNyJvgxWipCZKMhOUMasnbS2EdE5mgzKl62m_YyqBBciDW2Eux1yA=h900-rw)
