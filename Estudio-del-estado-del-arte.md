@@ -8,6 +8,32 @@ Disponible en: https://play.google.com/store/apps/details?id=com.came.domoticui&
 
 Cuenta con una interfaz gráfica sencilla que te permite recrear mapas de las habitaciones de tu casa y controlar una serie de aparatos, como control del termostato, encendido de luces, abrir y cerrar elementos, etc.
 
+
+**Proteus IoT Controller**
+
+Tiene 1000 descargas y una valoración de 4,3.
+
+Proteus IoT Controller trabaja con la aplicación de escritorio Proteus IoT Builder para permitir el desarrollo de electrodomésticos del Internet of Things basados en hardware Arduino de las siguientes formas:
+
+* Diseñar un Panel Virtual Frontal para tu electrodoméstico y desarrollar firmware apropiado usando Proteus IoT builder
+* Simular el electrodoméstico con Proteus y ver su Panel Frontal usando la aplicación
+* Testear y debugear tu electrodoméstico incluyendo las operaciones del Panel Frontal
+* Programar Arduino con el firmware y los recursos creados en Proteus
+* Usar la aplicación IoT Controller para controlar el hardware real
+
+Ejemplos de pantallas desarrolladas con Proteus IoT Controller:
+
+![](https://lh3.googleusercontent.com/Ny5Jld18ABnKBScZAHGxs5KjvCb7F_xXWdladTZKy84Rfb9J_f7vKzEDogvQICckw4Q=h900-rw)
+
+En esta pantalla tenemos un ejemplo de una representación gráfica de temperaturas para la cual podemos variar la escala utilizada: horas, días y hasta por semanas
+
+![](https://lh3.googleusercontent.com/fvFNH_wzLWyxBFWLql1NtpzSML6a8uywXSlTCTILPgDXKX5p5saNS5xR8yyPLmsttyk=h900-rw)
+
+En esta pantalla tenemos un ejemplo de una estación climática capaz de medir valores como la temperatura, la velocidad y dirección del viento, así como la presión, humedad y cantidad de precipitaciones en milímetros.
+
+![](https://lh3.googleusercontent.com/c58aq2vUo6gx8tsPsiD21rEwUYIl_WUhvihYTtjMmg-7CAyA2YvRWpbgDW5O1bBXjfN6=h900-rw)
+
+
 **IoT@home**
 
 Se trata de una aplicación con 1 millón de descargas y una valoración de 3,4 puntos.
