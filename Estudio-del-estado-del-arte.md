@@ -11,6 +11,7 @@ Cuenta con una interfaz gráfica sencilla que te permite recrear mapas de las ha
 
 
 **Yeti - Smart Home Automation**
+
 Yeti ofrece la posibilidad de administrar, controlar y automatizar el funcionamiento de todos los dispositivos inteligentes destinados al ámbito del hogar desde cualquier parte del mundo. Presenta una gran compatibilidad con marcas y dispositivos, desde luces y sistemas de altavoces inalámbricos, hasta termostatos, electrodomésticos o sistemas de seguridad.
 
 Esta aplicación hace que la casa en la que se integran los dispositivos inteligentes se adapte al estilo de vida de los inquilinos, potenciando dichos dispositivos y permitiendo su control bajo una sola aplicación.
@@ -36,4 +37,36 @@ Disponible en:  https://play.google.com/store/apps/details?id=com.netbeast.yeti
 ![](https://lh3.googleusercontent.com/5kJ0ibKX1gPVulOJnGcRQkMpv4eEu5In7BVUKCGeIPLVZ9Gto7sZN_jEKjzUDMXShM0=h900)
 
 ![](https://lh3.googleusercontent.com/Zh_gu3yHpW3h5iTpOj5lqROb902Q1etZtfGDoJPQCzk2iUEaHn9WINUDd4dUxYP4avcB=h900)
+
+**ImperiHome - Smart Home & Smart City Management**
+
+Esta plataforma centraliza los dispositivos inteligentes de un hogar y los servicios de la ciudad inteligente dentro de una sola y única aplicación móvil.
+
+Características principales:
+
+* En pocos toques es posible acceder a servicios de Smart City o datos de 	movilidad urbana, calidad del aire, contadores de consumo de energía. Permitiendo a la vivienda inteligente obtener todos los beneficios de Smart City.
+	 	
+* Además es capaz de conectarse con dispositivos inteligentes de las marcas más populares y centros de automatización del hogar.
+	 	
+* Permite crear un panel de control totalmente personalizado.
+
+* Soporte de Android Wear, reconocimiento de voz, y acciones con etiquetas NFC.
+
+ImperiHome tiene una media de 3,9/5 estrellas en Google Play para un total de 1485 valoraciones. Así mismo, el número de descargas total es de 100.000.
+
+Disponible en: https://play.google.com/store/apps/details?id=com.imperihome.lite
+
+![](https://lh5.ggpht.com/4inZUJSz9pczM65xQx0kdhL_7v8lhVLJsE57sqlQqStjWEsyvBHHJFk8Ww7j-hxd3w=h900)
+
+![](https://lh6.ggpht.com/SNzPIclTQHwB7oLkCqsM_GvoNp6Q8HDePHzOaqp7QrDdw5_Q94bsGQfVvCuIyBSA7Zk=h900)
+
+![](https://lh4.ggpht.com/Hngxadg5G52Vk2kWEAjYTewoEfNld8_49qt34_HYr7fafWxq13OhSERRR3V8H2Z66nY=h900)
+
+![](https://lh4.ggpht.com/3kAm0REjxNDkKZRuXb5cw78DcyQW4nJHo44sHzRN4znMp-4QpqhIK06z0e7_-MtoHVA=h900)
+
+![](https://lh6.ggpht.com/eFmzyvaTK64d1TVtnNQhBv1ceyPvjSnKT-Ac4MkfbrPseyNbrZtrXazpQgSItcYZdg=h900)
+
+![](https://lh5.ggpht.com/BaojHxNyOrrqIC8zeW37s6NVQPp_sWgftQfffJFvRmJeutZgSVgIsrF3Sw4981lG4g=h900)
+
+
 
