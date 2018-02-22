@@ -4,9 +4,11 @@ Las herramientas elegidas para dicho estudio son: Domotic 3.0, IoT Manager, MQTT
 
 **Domotic 3.0**
 
+
 Disponible en: https://play.google.com/store/apps/details?id=com.came.domoticui&hl=es
 
 Cuenta con una interfaz gráfica sencilla que te permite recrear mapas de las habitaciones de tu casa y controlar una serie de aparatos, como control del termostato, encendido de luces, abrir y cerrar elementos, etc.
+
 
 
 **Proteus IoT Controller**
@@ -36,6 +38,7 @@ En esta pantalla tenemos un ejemplo de una estación climática capaz de medir v
 
 **IoT@home**
 
+
 Se trata de una aplicación con 1 millón de descargas y una valoración de 3,4 puntos.
 
 Destacable comentar sobre esta aplicación que es la primera que aparece al buscar referencias sobre aplicaciones de este campo, IoT.
@@ -54,6 +57,7 @@ Disponible en: https://play.google.com/store/apps/details?id=com.lguplus.homeiot
 
 
 **Yeti - Smart Home Automation**
+
 
 Yeti ofrece la posibilidad de administrar, controlar y automatizar el funcionamiento de todos los dispositivos inteligentes destinados al ámbito del hogar desde cualquier parte del mundo. Presenta una gran compatibilidad con marcas y dispositivos, desde luces y sistemas de altavoces inalámbricos, hasta termostatos, electrodomésticos o sistemas de seguridad.
 
