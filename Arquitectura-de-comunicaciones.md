@@ -8,4 +8,4 @@ Elementos hardware fundamentales:
 * **Raspberry:** Alojar al servidor
 * **Sensor de humedad:** Medir temperatura y humedad de la casa
 
-[[/images/Diagrama-arquitectura.png]]
+[[/images/entrega2/Diagrama-arquitectura.png]]
