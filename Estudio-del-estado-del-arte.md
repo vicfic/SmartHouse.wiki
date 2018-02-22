@@ -128,4 +128,29 @@ Disponible en: https://play.google.com/store/apps/details?id=com.imperihome.lite
 ![](https://lh5.ggpht.com/BaojHxNyOrrqIC8zeW37s6NVQPp_sWgftQfffJFvRmJeutZgSVgIsrF3Sw4981lG4g=h900)
 
 
+## MQTT Dash
+
+Esta aplicación tiene más de 50.000 descargas y una valoración de 4,8 en Google Play con 1.518 votaciones
+
+Aplicación que usa MQTT para gestionar múltiples brokers (nuestra raspberry servidora sería un broker) con la cual configurar múltiples topics (direcciones dentro de un broker MQTT en las cuales se publica información de un tipo de componente IoT al que pueden suscribirse y leer información otros componentes IoT a los cuales les sea de utilidad, esto siempre gestionado por el broker).
+
+La interfaz parece bastante cómoda y minimalista, siendo esta opinión secundada por los usuarios que comentan en la APP, esto indica que tiene las configuraciones, iconos y parámetros adecuados para una configuración completa y sencilla.
+
+La pantalla inicial de la aplicación, donde se configurarán los brokers sería la mostrada a continuación, y a su vez, la configuración de un nuevo broker a la derecha de la misma.
+
+
+Una vez configurado el broker puedes configurar dispositivos IoT de las siguientes características:
+
+* Text: Muestra mensajes de texto (por ejemplo, muestra de temperatura). Se espera que el texto sea un String.
+* Switch/Button: Muestra un estado y permite la interacción y modificación del mismo (Luz apagada/encendida). También puede comportarse como un botón estático.
+* Range/Progress: Dedicado a la representación de un progreso numérico o un rango (temperatura de un termostato). El tipo de datos recibido se contempla como String.
+* Multi Choice: La intención es mostrar un interruptor de múltiples opciones (cambio entre estados de un aire acondicionado). Los mensajes que se reciben son String.
+* Image: Muestra una imagen de una URL específica (estática o recibida en el payload del mensaje). Es posible recibir una fichero con una imagen como un binario. Se podría mostrar el tiempo con un icono o el estado de la puerta del garage con una cámara IP para saber si está abierta o cerrada.
+* Color: Muestra un rango de colores. Puede emplearse para especificar el color con el que debe iluminarse un LED inteligente. Se muestra como un valor Hexadecimal o String numérico.
+
+La interfaz de un broker configurado tendría un aspecto como el siguiente una vez configurado:
+
+Un menú de ejemplo de configuración de un dispositivo IoT podría ser el siguiente si hablamos de un Multi Choice:
+
+Disponible en: https://play.google.com/store/apps/details?id=net.routix.mqttdash&hl=es_419
 
