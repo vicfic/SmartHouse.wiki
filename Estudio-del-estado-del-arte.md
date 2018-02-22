@@ -138,7 +138,7 @@ La interfaz parece bastante cómoda y minimalista, siendo esta opinión secundad
 
 La pantalla inicial de la aplicación, donde se configurarán los brokers sería la mostrada a continuación, y a su vez, la configuración de un nuevo broker a la derecha de la misma.
 
-
+[[/images/entrega2/cap1.png]]
 Una vez configurado el broker puedes configurar dispositivos IoT de las siguientes características:
 
 * Text: Muestra mensajes de texto (por ejemplo, muestra de temperatura). Se espera que el texto sea un String.
@@ -150,7 +150,11 @@ Una vez configurado el broker puedes configurar dispositivos IoT de las siguient
 
 La interfaz de un broker configurado tendría un aspecto como el siguiente una vez configurado:
 
+[[/images/entrega2/cap2.png]]
+
 Un menú de ejemplo de configuración de un dispositivo IoT podría ser el siguiente si hablamos de un Multi Choice:
+
+[[/images/entrega2/cap3.png]]
 
 Disponible en: https://play.google.com/store/apps/details?id=net.routix.mqttdash&hl=es_419
 
