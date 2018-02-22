@@ -154,3 +154,30 @@ Un menú de ejemplo de configuración de un dispositivo IoT podría ser el sigui
 
 Disponible en: https://play.google.com/store/apps/details?id=net.routix.mqttdash&hl=es_419
 
+
+## Hager IoT Controller
+
+Se trata de una modesta aplicación que tiene entre 100 y 500 descargas, con una valoración media de 4,3 (6 votos en total)
+
+Permite fijar la hora del amanecer y el anochecer, sincronización son servicios cloud (como Amazon), planificar acciones para cuando el usuario llegue a casa, añadir alarmas, establecer un calendario, etc. 
+
+Es compatible con los siguientes productos y servicios:
+* Sonos
+* Philips Hue
+* Netatmo Weather station
+* Amazon Alexa
+* IFTTT
+
+
+![](https://lh3.googleusercontent.com/BVl1P3uLrUu5CoX0VAJvBpHDirbui2Ml_6M713dsDsoJNoFSS9cdD3SYbIZ3YQsSyKo=h900-rw)
+
+![](https://lh3.googleusercontent.com/4bvWElK9MwHlAFq2kqePqM1Y4w_ATQNpYxc9UyqrfR_ByLplaK1AS_THvzxXmXrQpho=h900-rw)
+
+![](https://lh3.googleusercontent.com/2cgY0LaB6FLTR97lEo6PutJoNV52hefetlFNA9kXSbvlp0yKqqVH3OVdrHfwjsBv7CoC=h900-rw)
+
+![](https://lh3.googleusercontent.com/fWnHZ7riRVVapLBK34C11V1yS5ZfBKkElAAO7Xz0xN1oe-_fDuQU7HK7ooyQe-9q15E=h900-rw)
+
+![](https://lh3.googleusercontent.com/rq70dd4LeKxw3PGOurSubSM3Mile2Ls63MUzO5lCOs53mGzI95hfismOSTzdHal-jg=h900-rw)
+
+![](https://lh3.googleusercontent.com/GeUKXhfK3uKyzo2lC8YFYcxRn7V5q5FhHyxM7LI9YCv-OPU9y6XuVbD32__h3ZfOQk4=h900-rw )
+
