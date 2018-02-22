@@ -8,6 +8,23 @@ Disponible en: https://play.google.com/store/apps/details?id=com.came.domoticui&
 
 Cuenta con una interfaz gráfica sencilla que te permite recrear mapas de las habitaciones de tu casa y controlar una serie de aparatos, como control del termostato, encendido de luces, abrir y cerrar elementos, etc.
 
+**IoT@home**
+
+Se trata de una aplicación con 1 millón de descargas y una valoración de 3,4 puntos.
+
+Destacable comentar sobre esta aplicación que es la primera que aparece al buscar referencias sobre aplicaciones de este campo, IoT.
+
+Vemos que es una aplicación desarrollada en Korea con gran número de usuarios y unas pantallas amigables y sencillas de entender con gran número de intuitivas ayudas visuales.
+
+![](https://my.ifdesign.de/upload/award_img_318/oex_large/208292_01_IoThome_image_01.jpg)
+
+![](https://lh3.googleusercontent.com/1MkYr_jl44NNY7rjZc0NSYqeG5_bdP9qjK2Uy23b3J4UyI70iir1ZmMADpjZOrYKDQ=h900-rw)
+
+![](https://lh3.googleusercontent.com/d-gLqL5kqp5Hp3bzEchsb5yvMXnsshziNF4i-SpLqVSv5Do7d_j1SFua_uIX2Ua5HUiY=h900-rw)
+
+Podemos entender que parte del gran éxito de esta aplicación radique sobre todo en la sencillez de la interacción del usuario con el sistema lo que nos recordará emplear gran énfasis en la usabilidad y en la sencillez del diseño de las interfaces.
+
+Disponible en: https://play.google.com/store/apps/details?id=com.lguplus.homeiot
 
 
 **Yeti - Smart Home Automation**
