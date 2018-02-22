@@ -14,7 +14,7 @@ Por último, en la parte de sensórica, esta aplicación contempla, por ejemplo,
 
 Disponible en: https://play.google.com/store/apps/details?id=com.came.domoticui&hl=es
 
-**IoT Manager **
+## **IoT Manager **
 
 Esta aplicación tiene más de 10000 descargas y una puntuación de 3,8 con 187 puntuaciones. Es una aplicación que funciona con MQTT y que, una vez configurada la conexión con un broker MQTT, te permite ir añadiéndole sensores y actuadores a partir de los distintos topics que existan. En su panel de control te permite, por un lado, ver la configuración de la conexión al broker MQTT, y por otro lado ver las distintas funcionalidades que tiene (por ejemplo, implementa funcionalidades como MQTT Subscribe y MQTT Publish).
 
@@ -23,7 +23,7 @@ Por otro lado, te habilita un panel de control bastante bueno en el que puedes i
 Disponible en: https://play.google.com/store/apps/details?id=ru.esp8266.iotmanager&hl=es_419
 
 
-**Proteus IoT Controller**
+## **Proteus IoT Controller**
 
 Tiene 1000 descargas y una valoración de 4,3.
 
@@ -48,7 +48,7 @@ En esta pantalla tenemos un ejemplo de una estación climática capaz de medir v
 ![](https://lh3.googleusercontent.com/c58aq2vUo6gx8tsPsiD21rEwUYIl_WUhvihYTtjMmg-7CAyA2YvRWpbgDW5O1bBXjfN6=h900-rw)
 
 
-**IoT@home**
+## **IoT@home**
 
 
 Se trata de una aplicación con 1 millón de descargas y una valoración de 3,4 puntos.
@@ -68,7 +68,7 @@ Podemos entender que parte del gran éxito de esta aplicación radique sobre tod
 Disponible en: https://play.google.com/store/apps/details?id=com.lguplus.homeiot
 
 
-**Yeti - Smart Home Automation**
+## **Yeti - Smart Home Automation**
 
 
 Yeti ofrece la posibilidad de administrar, controlar y automatizar el funcionamiento de todos los dispositivos inteligentes destinados al ámbito del hogar desde cualquier parte del mundo. Presenta una gran compatibilidad con marcas y dispositivos, desde luces y sistemas de altavoces inalámbricos, hasta termostatos, electrodomésticos o sistemas de seguridad.
@@ -97,7 +97,7 @@ Disponible en:  https://play.google.com/store/apps/details?id=com.netbeast.yeti
 
 ![](https://lh3.googleusercontent.com/Zh_gu3yHpW3h5iTpOj5lqROb902Q1etZtfGDoJPQCzk2iUEaHn9WINUDd4dUxYP4avcB=h900)
 
-**ImperiHome - Smart Home & Smart City Management**
+## **ImperiHome - Smart Home & Smart City Management**
 
 Esta plataforma centraliza los dispositivos inteligentes de un hogar y los servicios de la ciudad inteligente dentro de una sola y única aplicación móvil.
 
