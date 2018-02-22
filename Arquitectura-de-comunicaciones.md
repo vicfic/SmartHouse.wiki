@@ -7,3 +7,5 @@ Elementos hardware fundamentales:
 * **Esp8266 12e nodemcu:** Dar instrucciones del servidor al relé
 * **Raspberry:** Alojar al servidor
 * **Sensor de humedad:** Medir temperatura y humedad de la casa
+
+![]([[/images/Diagrama arquitectura.svg|]])
