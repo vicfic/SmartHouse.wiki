@@ -4,11 +4,23 @@ Las herramientas elegidas para dicho estudio son: Domotic 3.0, IoT Manager, MQTT
 
 **Domotic 3.0**
 
+Esta aplicación tiene más de 5000 descargas y tiene una puntuación de 4.2 con 64 votos. Cuenta con una interfaz gráfica sencilla que te permite recrear mapas de las habitaciones de tu casa y controlar una serie de aparatos, como control del termostato, encendido de luces, abrir y cerrar elementos, etc.
+
+Al instalar esta aplicación, te pide crear una cuenta y establecer la dirección de un servidor. Dado que en este paso aún no teníamos un servidor, miramos las distintas partes de la app y, en teoría, está centrado en la visualización y la interacción con la casa domótica, no incorpora una parte de localización en interiores ni un apartado de automatización.
+
+Por otro lado, te permite ir añadiendo y configurando las distintas habitaciones que tiene la casa, a las cuales después el usuario incorporará sus sensores y actuadores, como se puede ver en las imágenes de ejemplo de la app.
+
+Por último, en la parte de sensórica, esta aplicación contempla, por ejemplo, un termostato al cual te muestra la temperatura y te permite configurar un ventilador.
 
 Disponible en: https://play.google.com/store/apps/details?id=com.came.domoticui&hl=es
 
-Cuenta con una interfaz gráfica sencilla que te permite recrear mapas de las habitaciones de tu casa y controlar una serie de aparatos, como control del termostato, encendido de luces, abrir y cerrar elementos, etc.
+**IoT Manager **
 
+Esta aplicación tiene más de 10000 descargas y una puntuación de 3,8 con 187 puntuaciones. Es una aplicación que funciona con MQTT y que, una vez configurada la conexión con un broker MQTT, te permite ir añadiéndole sensores y actuadores a partir de los distintos topics que existan. En su panel de control te permite, por un lado, ver la configuración de la conexión al broker MQTT, y por otro lado ver las distintas funcionalidades que tiene (por ejemplo, implementa funcionalidades como MQTT Subscribe y MQTT Publish).
+
+Por otro lado, te habilita un panel de control bastante bueno en el que puedes ir viendo los distintos sensores y actuadores de tu escenario e interactuar con ellos.
+
+Disponible en: https://play.google.com/store/apps/details?id=ru.esp8266.iotmanager&hl=es_419
 
 
 **Proteus IoT Controller**
