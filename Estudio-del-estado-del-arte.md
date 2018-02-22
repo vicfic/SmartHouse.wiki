@@ -14,7 +14,7 @@ Por último, en la parte de sensórica, esta aplicación contempla, por ejemplo,
 
 Disponible en: https://play.google.com/store/apps/details?id=com.came.domoticui&hl=es
 
-## **IoT Manager **
+## IoT Manager
 
 Esta aplicación tiene más de 10000 descargas y una puntuación de 3,8 con 187 puntuaciones. Es una aplicación que funciona con MQTT y que, una vez configurada la conexión con un broker MQTT, te permite ir añadiéndole sensores y actuadores a partir de los distintos topics que existan. En su panel de control te permite, por un lado, ver la configuración de la conexión al broker MQTT, y por otro lado ver las distintas funcionalidades que tiene (por ejemplo, implementa funcionalidades como MQTT Subscribe y MQTT Publish).
 
