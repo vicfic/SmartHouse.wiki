@@ -181,3 +181,24 @@ Es compatible con los siguientes productos y servicios:
 
 ![](https://lh3.googleusercontent.com/GeUKXhfK3uKyzo2lC8YFYcxRn7V5q5FhHyxM7LI9YCv-OPU9y6XuVbD32__h3ZfOQk4=h900-rw )
 
+## IoT MQTT Panel
+
+Se trata de una aplicación que tiene entre 1.000 y 5.000 descargas, y que cuenta con una valoración de 4,3 con 38 votos.
+
+Permite administrar y visualizar dispositivos IoT basados en el protocolo MQTT. Con este aplicativo el usuario puede configurar su propia casa inteligente en un minuto, siendo esta muy sencilla y estando muy bien documentada.
+
+Es necesario destacar que todavía está en fase Beta, y que existe una versión gratuita y otra de pago.
+
+Algunas de sus principales características son:
+* Soporta MQTT(TCP) y Websocket (especialmente útil en redes con firewalls restrictivos
+* SSL para una segura comunicación
+* Funciones de exportación e importación de la configuración de la aplicación, para poder compartirlas con múltiples dispositivos.
+* Modo noche
+
+![](https://lh3.googleusercontent.com/MQzyQUS-qDI3fCAhX9NBzHg3K_szXUhGPhxvo9I2HqtXJH86W_iZlY75jISbxqceBLEk=h900-rw)
+
+![](https://lh3.googleusercontent.com/KmXhGJ_EYEROFn6YoqsG1QcJ8nlbP83cXI19n2T_9i0Swo31EeMa4utltTSgjHWf9-s=h900-rw)
+
+![](https://lh3.googleusercontent.com/pC8QaK1UGn4PZ5pMIcDsp_KCdjqjELwT1GfWNwkRnuEAhpeYoGxfLFeQReGhp4yj_uA=h900-rw)
+
+![](https://lh3.googleusercontent.com/BD1hBrXJuEQRuvMSXSvdlBc2luOH_3CtwyIDJAD7kw8qAjtvdoZ6PisZFsLXFZjKKpY=h310-rwç)
