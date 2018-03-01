@@ -3,7 +3,7 @@ En esta página se muestran los mock-ups creados con Android Studio.
 
 1. Configuración del servidor
 
-[[/images/entrega3/androidstudio/1.Servidor.png]]
+[[/images/entrega3/androidstudio/1. Servidor.png]]
 
 2. Lugares con los que puedes interactuar en la aplicación
 
