@@ -5,7 +5,8 @@ División en componentes de la  App y relación entre los mismos:
 2. Servicios:
     * Proximidad bluetooth. Lanzado por Activity 4
     * Geolocalización. Lanzado por Activity 4
-    * Pull de cambios
+    * Pull de cambios: Activity 1
+
 
 3. Proveedores de contenidos:
     * API Google Maps: Activity 10
