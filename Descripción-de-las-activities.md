@@ -1,5 +1,11 @@
 Descripción de los estados de cada Activity con las tareas generales que tienen que hacer en cada caso.
 
+**Activity 1: Configuración del servidor**
+* Una vez instalada la aplicación, es necesario configurar el servidor al que se tiene que conectar para obtener la información del sistema domótico.
+* Es necesario introducir la dirección IP y el puerto del servidor
+* Una vez introducidos los datos, el servidor le enviará toda la información necesaria para que la aplicación pueda trabajar con el sistema domótico de la casa.
+
+
 **Activity 2: Listado de lugares**
 * Al seleccionar esta sección de la aplicación, se muestra una lista con cada una de las habitaciones/escenarios de la vivienda. 
 * Al seleccionar un lugar, se muestra una lista con cada uno de los sensores/actuadores que se encuentran en el mismo (Activity 3)
