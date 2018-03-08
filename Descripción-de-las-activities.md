@@ -4,6 +4,18 @@ Descripción de los estados de cada Activity con las tareas generales que tienen
 * Al seleccionar esta sección de la aplicación, se muestra una lista con cada una de las habitaciones/escenarios de la vivienda. 
 * Al seleccionar un lugar, se muestra una lista con cada uno de los sensores/actuadores que se encuentran en el mismo (Activity 3)
 
+**Activity 3: Listado de sensores y actuadores**
+* Al entrar en esta activity, se cargará un listado de los actuadores dados de alta en el lugar seleccionado en la anterior activity.
+* Al seleccionar alguno de estos actuadores se podrá interactuar con ellos en función del actuador que se use (Siendo una bombilla, se podrá apagar/encender, siendo un radiador se podrá establecer su temperatura a mayores de lo anterior … ) 
+* También podremos añadir alguno de estos actuadores a favoritos haciendo click en el botón de la estrella (O bien quitarlos de favoritos si ya están)
+* Al salir de la activity sería interesante dejar de escuchar del servidor el estado actual de los sensores y actuadores del lugar en el que estamos
+
+**Activity 5: Favoritos**
+
+* Esta activity plantea un funcionamiento similar al de la Activity 3: Listado de sensores y actuadores pero los sensores y actuadores que manejaremos no serán de un lugar específico sino que serán los que haya ido seleccionando el usuario como favoritos durante su uso del sistema. 
+
+
+
 **Activity 7: Listado de usuarios**
 * Al seleccionar esta sección de la aplicación, se muestra una lista con cada una de las habitaciones/escenarios de la vivienda. 
 * Al seleccionar un usuario, se muestra una lista con los permisos que tiene sobre los distintos tipos de elementos (Activity 8)
