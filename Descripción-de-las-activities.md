@@ -16,8 +16,8 @@ Descripción de los estados de cada Activity con las tareas generales que tienen
 
 **Activity 6: Login**
 * Inicio de la activity, la misma muestra en la pantalla:
-  * Formulario donde se podrán proveer las credenciales de algún usuario registrado en el servidor.
-  * Acceso haciendo uso de una API externa, que se comunicará con un servicio online no administrado por nosotros. Este servicio tendrá posibilidad de registro y login, que deberá ser compatible con nuestro servidor y devolver en la respuesta si se aceptan o no las credenciales.
+ * Formulario donde se podrán proveer las credenciales de algún usuario registrado en el servidor.
+ * Acceso haciendo uso de una API externa, que se comunicará con un servicio online no administrado por nosotros. Este servicio tendrá posibilidad de registro y login, que deberá ser compatible con nuestro servidor y devolver en la respuesta si se aceptan o no las credenciales.
 
 
 **Activity 7: Listado de usuarios**
