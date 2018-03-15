@@ -1,4 +1,4 @@
-En esta página se recogen qué actividades necesitarán realizar tareas en background:
+En esta página se recogen qué actividades necesitarán realizar tareas en background.
 
 * **Página de login:** Necesita una asyntask para llevar a cabo el proceso de login, ya sea mediante usuario y contraseña o mediante la autenticación con Google.
 
