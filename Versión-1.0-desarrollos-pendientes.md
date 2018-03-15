@@ -12,5 +12,5 @@ En esta página se recogen qué actividades necesitarán realizar tareas en back
 
 * **Lugares:** Lanza un asynctask que ejecutará una petición GET contra el servidor para obtener la lista de lugares del domicilio registrados en el sistema domótico.
 
-* **Dispositivos: Una vez seleccionado un lugar, se Lanza un asynctask que ejecutará una petición GET contra el servidor para obtener la lista de dispositivos de dicho lugar. Si el usuario modifica el estado de un dispositivo, se realizará una petición POST al servidor, para guardar dicho cambio. **
+* **Dispositivos:** Una vez seleccionado un lugar, se Lanza un asynctask que ejecutará una petición GET contra el servidor para obtener la lista de dispositivos de dicho lugar. Si el usuario modifica el estado de un dispositivo, se realizará una petición POST al servidor, para guardar dicho cambio. 
 
