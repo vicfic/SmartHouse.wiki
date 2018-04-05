@@ -7,6 +7,7 @@ En esta página se muestran los mock-ups realizados para la aplicación utilizan
 [[/images/entrega6/MockupTabletMenuPrincipal.png]]
 
 2. Capturas 
+
 [[/images/entrega6/captura1.png]]
 
 [[/images/entrega6/captura2.png]]
