@@ -8,9 +8,9 @@ En esta página se muestran los mock-ups realizados para la aplicación utilizan
 
 2. Capturas 
 
-[[/images/entrega6/captura1.png]]
+[[/images/entrega6/captura1.PNG]]
 
-[[/images/entrega6/captura2.png]]
+[[/images/entrega6/captura2.PNG]]
 
 
 3. Cambios realizados para utilizar fragments
