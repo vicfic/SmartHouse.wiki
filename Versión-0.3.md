@@ -6,4 +6,4 @@ En esta página se detallan las funcionalidades de sensorizado que se utilizará
 * **Wifi**:  
 
 
-* **Beacons bluetooth: ** 
+* **Beacons bluetooth:** 
