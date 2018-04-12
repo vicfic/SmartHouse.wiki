@@ -9,7 +9,7 @@ En esta página se detallan las funcionalidades de sensorizado que se utilizará
 * **Beacons bluetooth:** Haciendo uso de la librería "AltBeacon" se creó un servicio en backgroud que comprueba los beacons que están cerca del dispositivo. Una vez que dicho servicio detecta algún beacon, transmitirá un mensaje a una actividad creada para testear el funcionamiento de dicha librería. A continuación podremos ver una captura de pantalla donde se detectan dos beacons (en realidad 1, pero replicado):
 
 ![test][[/images/entrega7/sensorBeacons.png] | width=100]
-<img src="/images/entrega7/sensorBeacons.png" width="48">
+<img src="/images/entrega7/sensorBeacons.png" width="100">
 
 Además, para esta entrega se han realizado **otras tareas**:
  - Se ha añadido la autenticación con Google.
