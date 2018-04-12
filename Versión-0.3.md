@@ -16,3 +16,5 @@ Además, para esta entrega se han realizado otras tareas:
  - Se ha incorporado un TabLayout para poder navegar cómodamente entre los fragmentos "Usuarios", "Favoritos", "Rutinas" y "Lugares".
 
 A continuación se muestra una imagen desde donde se puede acceder a las actividades creadas para testear los beacons, wifi y gps:
+
+[[/images/entrega7/diagramaSensorica.jpg]]
