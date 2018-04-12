@@ -17,4 +17,6 @@ Además, para esta entrega se han realizado otras tareas:
 
 A continuación se muestra una imagen desde donde se puede acceder a las actividades creadas para testear los beacons, wifi y gps:
 
-[[/images/entrega7/diagramaSensorica.jpg]]
+[[SmartHouse/images/entrega7/diagramaSensorica.jpg]]
+
+[[/images/entrega7/sensorBeacons.jpg]]
