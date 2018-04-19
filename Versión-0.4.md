@@ -2,7 +2,7 @@ Las funcionalidades relativas a esta entrega fueron integradas en versiones prev
 
 * Verificación de acceso a Google Play Services
 * Código básico de log-in contra Google
-[[/images/entrega8/loginGoogle.jpeg]]
+[[/images/entrega8/loginGoogle.jpeg | height=100px]]
 * Acceso a los datos de geolocalización
 [[/images/entrega8/activityGps.jpeg]]
 
