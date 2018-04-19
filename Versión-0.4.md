@@ -2,7 +2,9 @@ Las funcionalidades relativas a esta entrega fueron integradas en versiones prev
 
 * Verificación de acceso a Google Play Services
 * Código básico de log-in contra Google
+[[/images/entrega8/loginGoogle.jpeg]]
 * Acceso a los datos de geolocalización
+[[/images/entrega8/activityGps.jpeg]]
 
 Por este motivo, todavía no se ha generado la versión 0.4 de la presente aplicación.
 
