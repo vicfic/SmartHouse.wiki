@@ -19,5 +19,5 @@ Además, para esta entrega se han realizado **otras tareas**:
 
 A continuación se muestra una imagen desde donde se puede acceder a las actividades creadas para testear los beacons, wifi y gps:
 
-[[/images/entrega7/diagramaSensorica.jpg | height=100px]]
+[[/images/entrega7/diagramaSensorica.jpg]]
 
