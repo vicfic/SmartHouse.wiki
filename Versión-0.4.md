@@ -16,3 +16,5 @@ La versión 0.4 incorpora nuevas funcionalidades relativas a la geolocalización
 * Poder ajustar el perímetro para que se activen las notificaciones
 * Activar o desactivar la rutina correspondiente
 * Activar la calefacción de manera automática al entrar en el perímetro
+
+En cuanto a las funciones de geolocalización, cabe destacar que la ubicación del domicilio viene dado por el servidor del sistema domótico, por lo que no se puede modificar. Lo que si se permite modificar es la distancia a la que tiene que estar el usuario par que se active/desactive la calefacción o para que el sistema muestre la notificación.
