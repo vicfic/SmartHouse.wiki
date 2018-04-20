@@ -16,3 +16,7 @@ En esta página se muestra el registro de versiones publicadas de la aplicación
 * **Version 0.3** Primera aproximación utilizando sensores
     * Añadido código para trabajar con la conexión wifi, el gps y los beacons. 
     * _Fecha de publicación: 12 de abril de 2018_
+
+* **Version 0.4** Añadidas funciones avanzadas de geolocalización.
+    * Añadido código de la rutina de encendido automático de la calefacción, que permite establecer la distancia a partir de la que se notifique al usuario o se active automáticamente la calefacción del hogar. 
+    * _Fecha de publicación: 19 de abril de 2018_
