@@ -8,5 +8,7 @@ Para el almacenamiento se ha optado por utilizar preferencias compartidas (Share
 
 * **Estado rutinas:** Se toma como ejemplo la rutina de encender la calefacción automáticamente cuando el usuario se encuentra a una distancia determinada del domicilio. Para esto, se almacena si dicha funcionalidad está activada y la distancia deseada.
 
+En cuanto al servidor Django, se utiliza la base de datos por defecto, SQLite 3.
 
 Para esta entrega no se ha generado un nuevo APK, dado que en anteriores versiones ya surgió la necesidad de implementar el almacenamiento.
+
