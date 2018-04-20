@@ -1,6 +1,6 @@
 En esta versión se detallan las funcionalidades incluidas respecto al almacenamiento en la aplicación.
 
-Para el almacenamiento se ha optado por utilizar preferencias compartidas (Shared preferences) debido a la naturaleza de los datos de almacenar. Se trata de muy poca información, almacenada en forma de datos primitivos de forma persistente como pares clave-valor. Concretamente, las funcionalidades que necesitan hacer uso de almacenamiento son las siguientes:
+Para el almacenamiento se ha optado por utilizar preferencias compartidas (Shared preferences) debido a la naturaleza de los datos a almacenar. Se trata de muy poca información, almacenada en forma de datos primitivos de forma persistente como pares clave-valor. Concretamente, las funcionalidades que necesitan hacer uso de almacenamiento son las siguientes:
 
 * **Configuración del servidor:** Datos necesarios para conectarse con el servidor doméstico, que constituye el núcleo del sistema domótico. Se trata de la dirección IP del servidor y el puerto.
 
