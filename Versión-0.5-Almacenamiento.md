@@ -1,0 +1,1 @@
+En esta versión se detallan las funcionalidades incluidas respecto al almacenamiento en la aplicación.
