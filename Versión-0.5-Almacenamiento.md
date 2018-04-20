@@ -6,3 +6,5 @@ Para el almacenamiento se ha optado por utilizar preferencias compartidas (Share
 * Geofencing
 * Estado rutinas
 
+
+Para esta entrega no se ha generado un nuevo APK, dado que en anteriores versiones ya surgió la necesidad de implementar el almacenamiento.
