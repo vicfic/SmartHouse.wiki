@@ -9,9 +9,8 @@ Las funcionalidades relativas a esta entrega fueron integradas en versiones prev
 
 [[/images/entrega8/activityGps.jpeg | height=400px]]
 
-Por este motivo, todavía no se ha generado la versión 0.4 de la presente aplicación.
 
-La versión 0.4 será publicada cuando finalice el desarrollo de las funciones de geolocalización, que incluyen:
+La versión 0.4 incorpora nuevas funcionalidades relativas a la geolocalización, concretamente:
 
 * Avisar al usuario cuando se encuentre en un área cercana a la vivienda
 * Poder ajustar el perímetro para que se activen las notificaciones
