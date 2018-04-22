@@ -10,5 +10,9 @@ Para el almacenamiento se ha optado por utilizar preferencias compartidas (Share
 
 En cuanto al servidor Django, se utiliza la base de datos por defecto, SQLite 3.
 
+Implementamos esta semana dicha base de datos siguiendo el siguiente diagrama Entidad-Relación:
+
+[/images/entrega9/EntidadRelacion.png]
+
 Para esta entrega no se ha generado un nuevo APK, dado que en anteriores versiones ya surgió la necesidad de implementar el almacenamiento.
 
