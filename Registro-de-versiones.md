@@ -27,3 +27,7 @@ En esta página se muestra el registro de versiones publicadas de la aplicación
     * Configuración de los parámetros del servidor domótico.
     * Documentación de la base de datos del servidor.
     * _Fecha de publicación: 26 de abril de 2018_
+
+* **Version 0.6** Elementos multimedia.
+    * Incorporada pantalla EULA.
+    * UX: Mejoras visuales del fragment de usuarios.
