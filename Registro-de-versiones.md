@@ -31,3 +31,7 @@ En esta página se muestra el registro de versiones publicadas de la aplicación
 * **Version 0.6** Elementos multimedia.
     * Incorporada pantalla EULA.
     * UX: Mejoras visuales del fragment de usuarios.
+
+* **Version 1.0** Primera subida a Google Play.
+    * Se ha publicado la versión Beta de la aplicación en la Play Store, con un programa de Beta Testing cerrado. 
+    * _Fecha de publicación: 4 de mayo de 2018_
