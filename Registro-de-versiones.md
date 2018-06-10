@@ -20,3 +20,10 @@ En esta página se muestra el registro de versiones publicadas de la aplicación
 * **Version 0.4** Añadidas funciones avanzadas de geolocalización.
     * Añadido código de la rutina de encendido automático de la calefacción, que permite establecer la distancia a partir de la que se notifique al usuario o se active automáticamente la calefacción del hogar. 
     * _Fecha de publicación: 19 de abril de 2018_
+
+* **Version 0.5** Añadidas funciones de almacenamiento.
+    * Estado de rutinas del usuario.
+    * Coordenadas del domicilio en el que se encuentra el sistema domótico.
+    * Configuración de los parámetros del servidor domótico.
+    * Documentación de la base de datos del servidor.
+    * _Fecha de publicación: 26 de abril de 2018_
