@@ -5,3 +5,7 @@ Asimismo, como todavía no está desarrollada, no se ha publicado nueva versión
 
 
 En esta versión se ha añadido la ventana de la EULA, que se ejecuta nada más arrancar la aplicación. Por ello, ha sido necesario generar una nueva versión del APK.
+
+Referente a la UX, hemos aprovechado esta entrega para realizar una mejora visual en el fragmento de los usuarios añadiendo su imagen a la izquierda de su nombre:
+
+[[/images/entrega10/vistaUsuarios.png]] 
