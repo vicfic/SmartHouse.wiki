@@ -21,3 +21,6 @@ Implementamos una nueva rutina en esta versión, la rutina Wifi: Consiste en que
 
 [[/images/entrega11/RutinaWifi.png]]
 
+**APIs**
+
+Aprovechamos esta entrega a su vez para conectar el servidor Django desarrollado con nuestra aplicación de forma que los datos que se obtengan sean reales y se estén modificando, eliminando y visualizando a través de la aplicación.
