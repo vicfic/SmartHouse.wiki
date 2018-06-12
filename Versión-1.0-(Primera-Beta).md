@@ -10,7 +10,7 @@ Incluimos un elemento sonoro en el botón de favoritos para aportar algo de feed
 
 También adaptamos el diseño del Fragment de Lugares para que concordara con el de Usuarios añadiendo también una imagen para que resultara más visual.
 
-[[/images/entrega11/vistaLugares.png]] 
+[[/images/entrega11/VistaLugares.png]] 
 
 Por último, a la hora de arrancar la aplicación habíamos detectado un problema en el paso de la pantalla de Configuración Servidor a la pantalla de Menú Principal. Al realizar primero el paso a esta pantalla y posteriormente comprobar si estaba loggeado el usuario y, de no estarlo, mandarlo a la pantalla de Login; ocurría que durante unos segundos mientras hacíamos la comprobación, el usuario visualizaba la pantalla principal y luego se le redirigía a la de Login.
 Hemos cambiado este proceso para que realice la comprobación de loggeo y en función de eso, redirija a una pantalla o a otra. De esta forma, el usuario no visualiza información hasta que hemos asegurado que está autorizado para hacerlo.
