@@ -14,10 +14,9 @@ En ella se incorporan nuevas funcionalidades, como son:
 
 _Fecha de lanzamiento: 13 de junio de 2018_
 
-A continuación se detallan algunas de las mejoras implementadas, que serán detalladas más en profundidad en la presentación.
+A continuación se detallan **algunas de las mejoras implementadas**, que serán detalladas más en profundidad en la presentación.
 
 
-Las mejoras incluidas en esta versión son las siguientes:
 
 **UX**
 
