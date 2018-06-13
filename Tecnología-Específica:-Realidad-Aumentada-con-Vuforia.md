@@ -12,4 +12,11 @@ Para aproximarse a una solución de este tipo, se ha implementado una interfaz d
 **Marcadores**
 La funcionalidad de Realidad Aumentada necesita reconocer los marcadores registrados haciendo uso de la cámara del movil para generar a partir de estos la interfaz con la que posteriormente interactuará el usuario. Para esta práctica se ha decidido asignar un único marcador a la interfaz para demostrar la potencia de la aplicación de Realidad Aumentada.
 
-![Primer Marcador](https://i.imgur.com/6M9VGB1.png)
+![Primer Marcador](https://i.imgur.com/dHm73Rj.jpg)
+
+**Funcionalidad**
+La aplicación cumple con los objetivos que se buscaban salvo por la interacción con el servidor, en este caso, por falta de tiempo para la entrega final. Al iniciarse y reconocer el marcador mostrado anteriormente (puede incluso reconocerlo en la pantalla, con lo que no tienes que descargar la imagen), se generará la siguiente interfaz:
+
+![Interfaz de AR](https://i.imgur.com/6M9VGB1.png)
+
+**Guia de Instalación**
