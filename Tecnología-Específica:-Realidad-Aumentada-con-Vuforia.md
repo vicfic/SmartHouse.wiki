@@ -15,8 +15,16 @@ La funcionalidad de Realidad Aumentada necesita reconocer los marcadores registr
 ![Primer Marcador](https://i.imgur.com/dHm73Rj.jpg)
 
 **Funcionalidad**
-La aplicación cumple con los objetivos que se buscaban salvo por la interacción con el servidor, en este caso, por falta de tiempo para la entrega final. Al iniciarse y reconocer el marcador mostrado anteriormente (puede incluso reconocerlo en la pantalla, con lo que no tienes que descargar la imagen), se generará la siguiente interfaz:
+La aplicación cumple con los objetivos que se buscaban salvo por la interacción con el servidor, en este caso, por falta de tiempo para la entrega final. Al iniciarse y reconocer el marcador mostrado anteriormente (puede incluso reconocerlo en la pantalla, con lo que no tienes que descargar la imagen), se generará una interfaz con las siguientes secciones:
 
 ![Interfaz de AR](https://i.imgur.com/6M9VGB1.png)
 
+1. Es la pantalla de visualización de datos para la información proveniente del dispositivo IoT.
+2. Botones de configuración interactuables de forma tactil con los que especificar la temperatura a la que se quiere establecer el termostato.
+3. Botón de encendido/apagado del dispositivo que además ocultará o mostrará la interfaz. 
+**NOTA:** El botón identificado con el número 3 empieza desactivado y se requiere de una pulsación del usuario para activarlo y mostrar la interfaz por primera vez al arrancar la aplicación.
+
 **Guia de Instalación**
+Se debe instalar el .apk disponible en el [Directorio del Proyecto](https://github.com/vicfic/SmartHouse) dentro de la carpeta releases en la sección de Realidad Aumentada. Una vez realizado este paso, la aplicación podrá ser ejecutada solamente haciendo click en su botón correspondiente desde la interfaz principal de SmartHouse.
+
+![Botones en la interfaz principal](https://i.imgur.com/ThZp4tz.png)
